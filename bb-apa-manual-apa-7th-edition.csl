@@ -327,12 +327,12 @@
                 </group>
               </if>
               <else>
-                <text variable="title" font-style="italic"/>
+                <text variable="title" font-style="italic" font-weight="bold"/>
               </else>
             </choose>
           </else-if>
           <else>
-            <group delimiter=": " font-style="italic">
+            <group delimiter=": " font-style="italic"font-weight="bold>
               <text variable="title"/>
               <choose>
                 <if is-numeric="volume" match="none">
@@ -377,19 +377,19 @@
         </choose>
       </else-if>
       <else-if type="legal_case" match="any">
-        <text variable="title" font-style="italic"/>
+        <text variable="title" font-style="italic"font-weight="bold/>
       </else-if>
       <else-if type="legislation treaty" match="any">
         <text variable="title" form="short" text-case="title"/>
       </else-if>
       <else-if type="post webpage" match="any">
-        <text variable="title" form="short" font-style="italic" text-case="title"/>
+        <text variable="title" form="short" font-style="italic" font-weight="boldtext-case="title"/>
       </else-if>
       <else-if variable="container-title" match="any">
         <text variable="title" form="short" quotes="true" text-case="title"/>
       </else-if>
       <else>
-        <text variable="title" form="short" font-style="italic" text-case="title"/>
+        <text variable="title" form="short" font-style="italic"font-weight="bold text-case="title"/>
       </else>
     </choose>
   </macro>
@@ -960,20 +960,20 @@
   <macro name="reviewed-title">
     <choose>
       <if variable="reviewed-title">
-        <text variable="reviewed-title" font-style="italic"/>
+        <text variable="reviewed-title" font-style="italic"font-weight="bold/>
       </if>
       <else>
-        <text variable="title" font-style="italic"/>
+        <text variable="title" font-style="italic"font-weight="bold/>
       </else>
     </choose>
   </macro>
   <macro name="reviewed-title-intext">
     <choose>
       <if variable="reviewed-title">
-        <text variable="reviewed-title" form="short" font-style="italic" text-case="title"/>
+        <text variable="reviewed-title" form="short" font-style="italic"font-weight="bold text-case="title"/>
       </if>
       <else>
-        <text variable="title" form="short" font-style="italic" text-case="title"/>
+        <text variable="title" form="short" font-style="italic"font-weight="bold text-case="title"/>
       </else>
     </choose>
   </macro>
@@ -1062,16 +1062,16 @@
   <macro name="container-periodical">
     <group delimiter=". ">
       <group delimiter=", ">
-        <text variable="container-title" font-style="italic" text-case="title"/>
+        <text variable="container-title" font-style="italic"font-weight="bold text-case="title"/>
         <choose>
           <if variable="volume">
             <group>
-              <text variable="volume" font-style="italic"/>
+              <text variable="volume" font-style="italic"font-weight="bold/>
               <text variable="issue" prefix="(" suffix=")"/>
             </group>
           </if>
           <else>
-            <text variable="issue" font-style="italic"/>
+            <text variable="issue" font-style="italic"font-weight="bold/>
           </else>
         </choose>
         <choose>
@@ -1249,7 +1249,7 @@
           <group delimiter=", ">
             <choose>
               <if variable="number container-title" match="none">
-                <text variable="title" font-style="italic"/>
+                <text variable="title" font-style="italic"font-weight="bold/>
               </if>
               <else>
                 <text variable="title"/>
